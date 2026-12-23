@@ -9,11 +9,11 @@ The notebook is available in two languages, with the same code and the same resu
 | `modelagem_progressiva_torre.ipynb` | Portuguese |
 | `tower_progressive_modeling.ipynb` | English |
 
-It accompanies the article "Do oscilador de um grau de liberdade aos elementos finitos: modelagem progressiva da torre de uma turbina eólica" (From the single-degree-of-freedom oscillator to finite elements: progressive modeling of a wind turbine tower), by V. S. Vianna, T. H. Machado, I. C. Rodriguez, A. O. Warol, and G. B. Daniel, written for Revista Brasileira de Ensino de Física, and reproduces its numerical results.
+It accompanies the article "Do oscilador de um grau de liberdade aos elementos finitos: modelagem progressiva da torre de uma turbina eólica" (From the single-degree-of-freedom oscillator to finite elements: progressive modeling of a wind turbine tower), by V. S. Vianna, T. H. Machado, I. C. Rodriguez, A. O. Warol, and G. B. Daniel, written for Revista Brasileira de Ensino de Física, and reproduces its numerical results. The tag `v1.0` marks the version that corresponds to the article.
 
 ## Em português
 
-Este repositório contém um notebook em Python que constrói cinco modelos da torre da turbina eólica de referência de 5 MW do NREL, do oscilador de um grau de liberdade aos elementos finitos. A versão em português, `modelagem_progressiva_torre.ipynb`, traz o texto, os comentários do código e os resultados em português. Cada modelo parte de uma previsão que o estudante pode fazer antes do cálculo, e a Seção 2 inclui um exemplo de atividade com os Modelos 1 e 2, pensado para uma aula com planilha. Para usar o notebook em aula, limpe os resultados antes de distribuí-lo (no Jupyter, menu Edit, Clear Outputs of All Cells). As instruções de instalação estão em "How to run", abaixo.
+Este repositório contém um notebook em Python que constrói cinco modelos da torre da turbina eólica de referência de 5 MW do NREL, do oscilador de um grau de liberdade aos elementos finitos. A versão em português, `modelagem_progressiva_torre.ipynb`, traz o texto, os comentários do código e os resultados em português. Cada modelo parte de uma previsão que o estudante pode fazer antes do cálculo, e a Seção 2 inclui um exemplo de atividade com os Modelos 1 e 2, pensado para uma aula com planilha. Para usar o notebook em aula, limpe os resultados antes de distribuí-lo (no Jupyter, menu Edit, Clear Outputs of All Cells). As instruções de instalação estão em "How to run", abaixo. A etiqueta (tag) `v1.0` marca a versão que corresponde ao artigo.
 
 ## The five models
 
@@ -58,8 +58,8 @@ The full run takes about five minutes. Most of that time is spent on the wind re
 | 1 | 0.3786 | 0.3786 | | |
 | 2 | 0.3487 | 0.3487 | | |
 | 3 | 0.3363 | 0.3363 | 3.0741 | 3.0741 |
-| 4 | 0.3216 | 0.3251 | 2.2125 | 2.8751 |
-| 5 | 0.3209 | 0.3251 | 2.7922 | 2.8690 |
+| 4 | 0.3216 | 0.3251 | 2.2129 | 2.8751 |
+| 5 | 0.3209 | 0.3251 | 2.7928 | 2.8692 |
 
 The standard deviation of the displacement of the top under turbulent wind changes little among the five models. It goes from 0.52 mm to 0.57 mm when the wind has no spatial coherence and the response is dominated by the resonance in the first mode. With spatial coherence, slow fluctuations prevail, the tower responds to them almost statically, and the standard deviation goes from 0.97 mm to 1.04 mm. The position of the first natural frequency, in contrast, depends on the model.
 
